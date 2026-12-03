@@ -1,0 +1,171 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6d6ee;
+    margin: 0;
+    padding: 16px;
+}
+
+h1 {
+    color: #333333;
+}
+
+.oculto {
+  display: none !important;
+}
+
+/* Barra de historias */
+.barra {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: rgb(245, 194, 240);
+    padding: 12px;
+    border: 2px solid #64035a;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.boton-mas {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    border: 2px solid #bbbbbb;
+    border-radius: 50%;
+    color: #999999;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.lista {
+    display: flex;
+    gap: 12px;
+}
+
+.historia {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    border: 3px solid #d6249f;
+    border-radius: 50%;
+    padding: 0;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: rgb(245, 49, 219);
+}
+
+.historia img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#mensaje {
+    color: #c62828;
+    font-weight: bold;
+}
+
+/* Visor de pantalla completa */
+.visor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.contenido {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    height: 100%;
+}
+
+.contenido img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Barras de progreso */
+.barras {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    gap: 4px;
+    z-index: 2;
+}
+
+.segmento {
+    flex: 1;
+    height: 4px;
+    background-color: rgb(195, 8, 198);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.relleno {
+    width: 0;
+    height: 100%;
+    background-color: white;
+}
+
+.segmento.llena .relleno {
+    width: 100%;
+}
+
+.segmento.activa .relleno {
+    animation: llenar 3s linear forwards;
+}
+
+@keyframes llenar {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+/* Botones del visor */
+.cerrar {
+    position: absolute;
+    top: 22px;
+    right: 10px;
+    z-index: 2;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.flecha {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: none;
+    color: white;
+    font-size: 32px;
+    padding: 5px 12px;
+    cursor: pointer;
+}
+
+.izquierda {
+    left: 0;
+}
+
+.derecha {
+    right: 0;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Historias de 24 horas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <h1>Historias</h1>
+
+    <!-- Lista de historias con el botón + -->
+    <div class="barra">
+        <label for="inputImagen" class="boton-mas" title="Agregar historia">+</label>
+        <input type="file" id="inputImagen" accept="image/*" class="oculto">
+        <div id="listaHistorias" class="lista"></div>
+    </div>
+
+    <p id="mensaje"></p>
+
+    <!-- Visor de historias -->
+    <div id="visor" class="visor oculto">
+        <div id="contenido" class="contenido">
+            <div id="barras" class="barras"></div>
+            <button id="btnCerrar" class="cerrar">✕</button>
+            <img id="imagenVisor" alt="Historia">
+            <button id="btnAnterior" class="flecha izquierda">‹</button>
+            <button id="btnSiguiente" class="flecha derecha">›</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
